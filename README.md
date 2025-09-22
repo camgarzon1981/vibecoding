@@ -1,0 +1,2 @@
+# vibecoding
+Vibecoding validation
